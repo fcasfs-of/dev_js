@@ -1,0 +1,54 @@
+const LISTA_FERRAMENTAS = [
+    {
+        id: "formatador",
+        link: "formatador.html",
+        svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>',
+        textos: {
+            pt: {
+                titulo: "Formatador de JavaScript",
+                desc: "Organize códigos minificados com quebras de linha, indentação automática e estatísticas detalhadas.",
+                btn: "Abrir Formatador"
+            },
+            en: {
+                titulo: "JavaScript Formatter",
+                desc: "Organize minified code with line breaks, automatic indentation, and detailed size statistics.",
+                btn: "Open Formatter"
+            }
+        }
+    },
+    {
+        id: "decodificador",
+        link: "decodificador.html",
+        svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>',
+        textos: {
+            pt: {
+                titulo: "Decodificador e Codificador Eval",
+                desc: "Desempacote scripts ofuscados com eval(...) ou converta códigos limpos para o formato empacotado.",
+                btn: "Abrir Decodificador"
+            },
+            en: {
+                titulo: "Eval Decoder & Encoder",
+                desc: "Unpack obfuscated eval(...) scripts or encode clean JavaScript into packed eval format.",
+                btn: "Open Decoder"
+            }
+        }
+    },
+    {
+        id: "minificador",
+        link: "minificador.html",
+        svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></svg>',
+        textos: {
+            pt: {
+                titulo: "Conversor para Linha Única",
+                desc: "Junte todo o seu código JS em uma única linha contínua preservando strings, URLs e calculando GZIP.",
+                btn: "Abrir Conversor"
+            },
+            en: {
+                titulo: "Single-Line JS Converter",
+                desc: "Merge your JS code into a single continuous line preserving strings, URLs, and estimating GZIP size.",
+                btn: "Open Converter"
+            }
+        }
+    }
+];
+
