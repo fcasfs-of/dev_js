@@ -22,11 +22,12 @@ function aoClicarDecodificar() { processarCodigo("decodificar"); }
 
 function aoClicarCodificar() { processarCodigo("codificar"); }
 
+function aoClicarLimpar() { const codigoInput = document.getElementById("codigoInput"); codigoInput.value = ""; limparResultados(false); codigoInput.focus(); }
+
 function aoClicarCopiar() { const codigoResultado = document.getElementById("codigoResultado"); const textos = obterTextosAtuais(); if (!codigoResultado.value.trim()) { limparResultados(true); return; } codigoResultado.select(); codigoResultado.setSelectionRange(0, 99999); navigator.clipboard.writeText(codigoResultado.value).then(function() { mostrarNotificacao(textos.msgCopiado, "sucesso"); }).catch(function() { mostrarNotificacao(textos.msgErroCopiar, "erro"); }); }
 
 function aoClicarSalvar() { const conteudo = document.getElementById("codigoResultado").value; const textos = obterTextosAtuais(); if (!conteudo.trim()) { limparResultados(true); return; } const blob = new Blob([conteudo], { type: "application/javascript;charset=utf-8" }); const url = URL.createObjectURL(blob); const link = document.createElement("a"); link.href = url; link.download = idiomaAtual === "en" ? "eval-result.js" : "resultado-eval.js"; document.body.appendChild(link); link.click(); document.body.removeChild(link); URL.revokeObjectURL(url); mostrarNotificacao(textos.msgSalvo, "sucesso"); }
 
-function iniciarAplicacao() { injetarFaviconSVG(); injetarCSS(); construirInterface(); document.getElementById("idiomaSelect").addEventListener("change", aoMudarIdioma); document.getElementById("codigoInput").addEventListener("input", aoDigitarInput); document.getElementById("btnDecodificar").addEventListener("click", aoClicarDecodificar); document.getElementById("btnCodificar").addEventListener("click", aoClicarCodificar); document.getElementById("btnCopiar").addEventListener("click", aoClicarCopiar); document.getElementById("btnSalvar").addEventListener("click", aoClicarSalvar); aplicarIdioma(idiomaAtual); }
+function iniciarAplicacao() { injetarFaviconSVG(); injetarCSS(); construirInterface(); document.getElementById("idiomaSelect").addEventListener("change", aoMudarIdioma); document.getElementById("codigoInput").addEventListener("input", aoDigitarInput); document.getElementById("btnDecodificar").addEventListener("click", aoClicarDecodificar); document.getElementById("btnCodificar").addEventListener("click", aoClicarCodificar); document.getElementById("btnLimpar").addEventListener("click", aoClicarLimpar); document.getElementById("btnCopiar").addEventListener("click", aoClicarCopiar); document.getElementById("btnSalvar").addEventListener("click", aoClicarSalvar); aplicarIdioma(idiomaAtual); }
 
 iniciarAplicacao();
-
