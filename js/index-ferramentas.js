@@ -49,6 +49,23 @@ const LISTA_FERRAMENTAS = [
                 btn: "Open Converter"
             }
         }
+    },
+    {
+        id: "prosecurity",
+        link: "prosecurity.html",
+        svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
+        textos: {
+            pt: {
+                titulo: "Núcleo Criptográfico & Auditoria",
+                desc: "Audite a entropia de senhas, gere assinaturas digitais SHA-256 e criptografe textos com AES-GCM.",
+                btn: "Abrir ProSecurity"
+            },
+            en: {
+                titulo: "Cryptographic Core & Security Audit",
+                desc: "Audit password entropy, generate SHA-256 digital signatures, and encrypt payloads with AES-GCM.",
+                btn: "Open ProSecurity"
+            }
+        }
     }
 ];
 
