@@ -83,6 +83,23 @@ const LISTA_FERRAMENTAS = [
                 btn: "Open Simulator"
             }
         }
+    },
+        {
+        id: "prodata",
+        link: "prodata.html",
+        svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="8" x2="17" y2="8"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="7" y1="16" x2="13" y2="16"/></svg>',
+        textos: {
+            pt: {
+                titulo: "Gerador de Dados & Documentos (QA)",
+                desc: "Gere CPF, CNPJ (numérico/alfanumérico), RG, CNH, PIS, Título, RENAVAM, cartões e senhas para testes.",
+                btn: "Abrir ProData"
+            },
+            en: {
+                titulo: "Test Data & Document Generator (QA)",
+                desc: "Generate valid CPF, CNPJ (numeric/alphanumeric), RG, CNH, PIS, RENAVAM, credit cards, and passwords for QA.",
+                btn: "Open ProData"
+            }
+        }
     }
 ];
 
