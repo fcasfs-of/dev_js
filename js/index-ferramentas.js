@@ -2,6 +2,9 @@ const LISTA_FERRAMENTAS = [
     {
         id: "formatador",
         link: "formatador.html",
+        disable: false,
+        motivo: "",
+        categorias: ["codigo", "formatacao"],
         svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>',
         textos: {
             pt: {
@@ -19,6 +22,9 @@ const LISTA_FERRAMENTAS = [
     {
         id: "decodificador",
         link: "decodificador.html",
+        disable: false,
+        motivo: "",
+        categorias: ["codigo", "seguranca"],
         svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>',
         textos: {
             pt: {
@@ -36,6 +42,9 @@ const LISTA_FERRAMENTAS = [
     {
         id: "minificador",
         link: "minificador.html",
+        disable: false,
+        motivo: "",
+        categorias: ["codigo", "formatacao"],
         svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 14 10 14 10 20"/><polyline points="20 10 14 10 14 4"/><line x1="14" y1="10" x2="21" y2="3"/><line x1="3" y1="21" x2="10" y2="14"/></svg>',
         textos: {
             pt: {
@@ -53,6 +62,9 @@ const LISTA_FERRAMENTAS = [
     {
         id: "prosecurity",
         link: "prosecurity.html",
+        disable: false,
+        motivo: "",
+        categorias: ["seguranca"],
         svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
         textos: {
             pt: {
@@ -70,6 +82,9 @@ const LISTA_FERRAMENTAS = [
     {
         id: "calculadora",
         link: "calculadora.html",
+        disable: false,
+        motivo: "",
+        categorias: ["negocios"],
         svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="9" x2="15" y2="9"/><line x1="9" y1="13" x2="15" y2="13"/><line x1="9" y1="17" x2="15" y2="17"/></svg>',
         textos: {
             pt: {
@@ -84,9 +99,12 @@ const LISTA_FERRAMENTAS = [
             }
         }
     },
-        {
+    {
         id: "prodata",
         link: "prodata.html",
+        disable: false,
+        motivo: "",
+        categorias: ["qa", "codigo"],
         svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="7" y1="8" x2="17" y2="8"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="7" y1="16" x2="13" y2="16"/></svg>',
         textos: {
             pt: {
